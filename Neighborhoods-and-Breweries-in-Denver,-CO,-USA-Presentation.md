@@ -10,6 +10,7 @@ The distribution is scattered.  Two quick visuals support the concept of these b
 Map
 This map is the first visual that shows uneven distribution of breweries in Denver neighborhoods.  Neighborhoods are big blue dots, and breweries are small green dots.
 
+![report_map](https://github.com/mtnbike14/Coursera_Capstone/blob/master/report_map.jpg)
 
 Breweries are clustered downtown and north (purple circle) while we can find multiple neighborhoods to the south and west (red circles for examples) with no nearby breweries.
 All of these neighborhoods are within Denver proper, which means that they all have a significant population.  There are no ‘rural’ areas on the map if you will, so a neighborhood missing a brewery might be missing a key market place for, say, after work patrons.
