@@ -17,15 +17,18 @@ All of these neighborhoods are within Denver proper, which means that they all h
 
 Distribution number
 Next is this simple histogram.  Distribution is all over the place with some areas having zero in the cutoff distance, then some having a few, and only a handful of neighborhoods downtown having a lot.
- 
+
+![histo](https://github.com/mtnbike14/Coursera_Capstone/blob/master/histo.jpg)
 
 The top four neighborhoods with nearby breweries are near downtown, no surprise there:
- 
+
+![top 4](https://github.com/mtnbike14/Coursera_Capstone/blob/master/top_4.jpg)
 
 But I was surprised to find 11 neighborhoods with no nearby breweries.  Not all of these neighborhoods are on the edge of the city when you look at the map either.
- 
+
+![0 11](https://github.com/mtnbike14/Coursera_Capstone/blob/master/low_11.jpg)
+
 Based on this report, it looks like there is still opportunity in many areas of an already big market.  This shows a good starting point that the market is not even, and if you make a good product in a good location (less brewing competition, but restaurants nearby?) then there is a solid chance of success here.
 
 Conclusion
 My conclusion is there are several neighborhoods with communities of people that might enjoy a local brewery.  The Goldsmith neighborhood and Overland might be the best starting spots to look as ‘cold’ areas that are still well accessible by many other neighborhoods (and suburbs) of Denver.  It looks like further research and potential investment is warranted here!
-!
